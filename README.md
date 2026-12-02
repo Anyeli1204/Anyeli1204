@@ -5,7 +5,7 @@ Estudiante de Ciencia de la Computación en **UTEC** (Lima, Perú). Me gusta con
 ### Lo que estoy construyendo
 
 - **PredIA**: inteligencia inmobiliaria para desarrolladoras. Encuentra terrenos en Lima con potencial, situación legal revisada y disposición de venta confirmada. Hoy está en validación comercial con un globo 3D de terrenos (Next.js + Cesium), una API en Hono + Postgres y un pipeline de edificios 3D de Lima y Callao.
-- **[Epsilon Academy](https://epsilonacademy.vercel.app)**: plataforma en producción que conecta a alumnos del Diploma IB en Perú con tutores verificados. Tiene reservas, pagos, paneles de alumno, tutor y administrador. Usa Supabase y Vercel.
+- **[Epsilon Academy](https://epsilonacademy.vercel.app)**: plataforma en producción que conecta a alumnos de primaria, secundaria y universidad en Perú con tutores verificados. Tiene reservas, pagos, paneles de alumno, tutor y administrador. Usa Supabase y Vercel.
 - **Orquestador multiagente**: agentes de OpenAI y Claude que trabajan como un equipo de desarrollo (PM, arquitectura, ingeniería y QA) con aprobación humana antes de integrar.
 
 ### Proyectos destacados
