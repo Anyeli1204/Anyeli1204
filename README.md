@@ -14,7 +14,6 @@ Estudiante de Ciencia de la Computación en **UTEC** (Lima, Perú). Me gusta con
 |---|---|---|
 | [justicia-cercana](https://github.com/Anyeli1204/justicia-cercana) | Prototipo offline-first para jueces de paz rurales · [demo](https://ihc-rust.vercel.app) | React, TypeScript, Vite |
 | [alerta-utec](https://github.com/Anyeli1204/alerta-utec) | Reporte de incidentes en el campus con mapa en tiempo real · [demo](https://cloud-front-hack.vercel.app) | Next.js, Tailwind, Leaflet |
-| [zhenda-trazabilidad](https://github.com/Anyeli1204/zhenda-trazabilidad) | Trazabilidad de lotes para agroexportadora · [demo](https://zhenda.vercel.app) | Next.js, TypeScript |
 | [scrapetok-backend](https://github.com/Anyeli1204/scrapetok-backend) | Analítica de TikTok con microservicios | Spring Boot, PostgreSQL, React |
 | [disrupton-ar-app](https://github.com/Anyeli1204/disrupton-ar-app) | App de realidad aumentada para piezas culturales | Flutter, Java, Firebase, Gemini |
 | [fidelizacion-restaurantes-eda](https://github.com/Anyeli1204/fidelizacion-restaurantes-eda) | Programa de puntos orientado a eventos | Python, RabbitMQ, arquitectura hexagonal |
