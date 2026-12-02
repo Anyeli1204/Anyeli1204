@@ -13,6 +13,8 @@ Estudiante de Ciencia de la Computación en **UTEC** (Lima, Perú). Me gusta con
 
 Los repositorios de estos proyectos son privados. Si quieres ver el código, escríbeme.
 
+Estos son solo algunos: tengo más de 50 proyectos entre productos propios, hackatones y cursos, como microservicios, apps de realidad aumentada, sistemas en la nube, procesadores RISC-V en Verilog y prototipos de interacción humano-computador. Puedes ver los públicos en [mis repositorios](https://github.com/Anyeli1204?tab=repositories).
+
 ### Herramientas
 
 TypeScript · JavaScript · Python · Java · C++ · SQL · Verilog · Dart
